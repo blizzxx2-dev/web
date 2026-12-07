@@ -7,7 +7,7 @@ internal link is relative.
 
 - `index.html`, `games/<game>/`, `press/`, `404.html`: the pages
 - `assets/`: CSS, JS, fonts, icons, images and press-kit files
-- `engagement/`, `fight/`, `street-takeover/`, `field-surgeon/`, `trevorgames/`: clips and images the pages play
+- `engagement/`, `trevorgames/`: clips and images the pages play
 - `tools/site/`: authoring scripts. `python3 tools/site/build.py` regenerates the pages, and
   `python3 tools/site/linkcheck.py` must print `PROBLEMS: 0`.
 
